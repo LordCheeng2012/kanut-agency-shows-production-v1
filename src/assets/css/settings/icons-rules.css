@@ -1,0 +1,6 @@
+i{
+font-size:clamp(2rem,1.5rem,5rem) !important ;
+}
+i:hover{
+color: var(--primary-b-black);
+}

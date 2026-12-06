@@ -9,19 +9,20 @@ export const Button = ({
 }) => {
   if (!children) return;
   return (
-    <button onClick={onClick} className={`${classname} ${b[type]} ${b[size]}`}>{children}</button>
+    <button onClick={onClick} className={`${classname && classname} ${b[type]} ${b[size]}`}>{children}</button>
   );
 };
 export const ButtonCircle = ({
   classname = null,
   children,
   type = "primary",
-  size = "small",
+  size = "auto",
+  transparent=false,
   onClick = ()=> undefined
 }) => {
   if (!children) return;
   return (
-    <button onClick={onClick} className={`${b["circle"]} ${b[type]} ${b[size]} ${classname && classname}`}>
+    <button onClick={onClick} className={`${b["circle"]} ${b[type]} ${b[size]} ${classname && classname} ${transparent && "transparent"}`}>
       {children}
     </button>
   );

@@ -47,7 +47,9 @@
 .background-shows {
   background-image: url("../../imgs/transitions/image_3.png");
 }
-
+.transparent{
+  background-color: transparent !important;
+}
 
 .center {
   display: flex;

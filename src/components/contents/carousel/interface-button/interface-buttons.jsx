@@ -8,8 +8,7 @@ export const Interface = ({classname = '' , isghost = false,refItemsCarousel = n
   const buildclass = `${s['interface-content']} ${show}`;
 
   return (
-    <div className = {buildclass}>
-      <section className ={`${s['io-options']}`}>
+    <div className = {buildclass}>    
         <section className ={`${classname} ${s['io-buttons']}`}>
             <ButtonCircle type="ghost"
             data-action="prev" onClick={() => movePrev(refItemsCarousel)}>
@@ -21,8 +20,6 @@ export const Interface = ({classname = '' , isghost = false,refItemsCarousel = n
                 <h1>{`>`}</h1>
             </ButtonCircle>
         </section>
-
-      </section>
     </div>
   )
 }

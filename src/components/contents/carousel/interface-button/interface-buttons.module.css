@@ -14,20 +14,18 @@
     pointer-events:none;
     z-index: -1;
 }
-.io-options{
+
+.io-buttons{
     width: 100%;
     position: absolute;
-    z-index: 1000;
     display: flex;
     flex-direction: column;
-}
-.io-buttons{
     pointer-events: auto;
     display: flex;
     flex-direction: row;
     justify-content: space-between;
     align-items: center;
     padding: 1%;
-    z-index: 1001;
+    z-index: 1;
     
 }

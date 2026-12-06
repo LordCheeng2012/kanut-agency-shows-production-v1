@@ -1,62 +1,62 @@
 :root {
-  --size-circle: 15px;
-  --size-sm: 5vh;
-  --size-md: 10vh;
-  --size-big: 15vh;
-  --size-extra-big: 20vh;
-  --pd-sm: 10px;
-  --pd-md: 15px;
-  --pd-big: 20px;
-  --pd-ext-bg: 30px;
-  --font-size-sm: 3vh;
-  --font-size-md: 5vh;
-  --font-size-big: 7vh;
-  --font-size-extra-big: 9vh;
+  --size-circle: 5vh;
+  --size-sm: auto;
+  --size-md: 8vh;
+  --size-big: 10vh;
+  --size-extra-big: 15vh;
+  --pd-sm: 0.3em;
+  --pd-md: 0.5em;
+  --pd-big: 0.8em;
+  --pd-ext-bg: 1em;
+  --font-size-sm: var(--fs-sm);
+  --font-size-md: var(--fs-md);
+  --font-size-big: var(--fs-lg);
+  --font-size-extra-big: var(--fs-xl);
 }
 
-button {
+button{
   border-radius: 5px;
   border: none;
   cursor: pointer;
   text-align: center;
-  padding-inline: 1rem;
+  padding-inline: clamp(0.3rem, 0.5rem, 1rem);
+  cursor: pointer;
 }
 
 .auto {
+  font-size: var(--font-size-sm);
   height: auto;
-  width: auto;
+  min-width: var(--size-sm) ;
+  font-weight: 100;
 }
 
 /* sizes */
 .small {
   font-size: var(--font-size-sm);
   height: var(--size-sm);
-  width: var(--size-sm) ;
-  padding-left: var(--pd-sm);
-  padding-right: var(--pd-sm);
+  min-width: var(--size-sm) ;
+  padding: var(--pd-sm);
   font-weight: 100;
 }
 .medium {
   font-size: var(--font-size-md);
   height: var(--size-md);
-  width: var(--size-md) ;
-  padding-left: var(--pd-md);
-  padding-right: var(--pd-md);
+  min-width: var(--size-md) ;
+  padding: var(--pd-md);
   font-weight: 500;
 }
 .big {
   font-size: var(--font-size-big);
-  height: var(--size-big);
-  width: var(--size-big) ;
-  padding-left: var(--pd-big);
-  padding-right: var(--pd-big);
+  max-height: var(--size-big);
+  min-width: var(--size-big) ;
+  padding: var(--pd-big);
   font-weight: 800;
 }
 
 .extra-big {
   font-size: var(--font-size-extra-big);
   height: var(--size-big);
-  width: var(--size-big) * 2;
+  min-width: var(--size-big) * 2;
   padding-left: var(--pd-ext-bg);
   padding-right: var(--pd-ext-bg);
   font-weight: 800;
@@ -83,6 +83,10 @@ button {
   background-color: var(--primary-w);
   color: var(--primary-b-black);
 }
+.black {
+  background-color: transparent;
+  color: var(--primary-w);
+}
 .ghost {
   background-color: var(--gray-white-ghost);
   color: var(--primary-b-black);
@@ -91,17 +95,50 @@ button {
   background-color: var(--segondary-brown);
   color: var(--primary-w);
 }
+
+.primary:hover {
+  background-color: var(--primary-w);
+  color: var(--segondary-pink);
+}
+.sky:hover {
+  background-color: var(--primary-w);
+  color: var(--segondary-sky-b);
+}
+.gold:hover {
+  background-color: var(--primary-w);
+  color: var(--segondary-gold);
+}
+.blue:hover {
+  background-color: var(--primary-w);
+  color: var(--blue);
+}
+.white:hover {
+  background-color: var(--primary-b-black);
+  color: var(--primary-w);
+}
+.black:hover {
+  color: black;
+  background-color:var(--primary-w);
+}
+.ghost:hover {
+  background-color: var(--primary-b-black);
+  color: var(--gray-white-ghost);
+}
+.brown:hover {
+  background-color: var(--primary-w);
+  color: var(--segondary-brown);
+}
+
 /* formas */
+.circle > *{
+  min-width: clamp(5vw, 0.5vw, 7vw);
+}
 .circle {
   border-radius: 50%;
   text-align: center;
-  padding: 1vh;
 }
-.circle * {
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  align-items: center;
-  height: auto;
-  line-height: 0;
+@media (min-width:768px) {
+ .circle > *{
+  min-width: clamp(3vw, 1vw,5vw);
+}
 }

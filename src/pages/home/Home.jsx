@@ -15,7 +15,7 @@ export default function HomePage() {
         src={`${transitions}/image_1.webp`}
         mobileSrc={`${transitions}/mobile/image_1.webp`}
       />
-      <Button size="medium" classname="free-content" type="blue">
+      <Button size="medium" type="blue">
         Informes
       </Button>
     </div>,
@@ -25,7 +25,7 @@ export default function HomePage() {
         src={`${transitions}/image_2.webp`}
         mobileSrc={`${transitions}/mobile/image_2.webp`}
       />
-      <Button size="medium" classname="free-content" type="sky">
+      <Button size="medium" type="sky">
         Informes
       </Button>
     </div>,
@@ -35,7 +35,7 @@ export default function HomePage() {
         src={`${transitions}/image_3.webp`}
         mobileSrc={`${transitions}/mobile/image_3.webp`}
       />
-      <Button size="medium" classname="free-content" type="primary">
+      <Button size="medium" type="primary">
         Informes
       </Button>
     </div>,

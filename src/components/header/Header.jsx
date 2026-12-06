@@ -1,30 +1,38 @@
-import { useState } from "react";
+import { useRef, useState } from "react";
 import { DrowItem } from "./drop-down-item/drop-down-item.jsx";
 import kanut from "@imgs/kanut.png";
 import styles from "./header.module.css";
-import { ButtonCircle, Separator } from "@components";
-import ArrowDropIcon from "@components/icons/arrow-drop-icon.jsx";
+import { ButtonCircle, Separator, WhatsAppIcon } from "@components";
+import ArrowDropIcon from "@components/icons/arrow-icon/arrow-drop-icon.jsx";
 import { UseViewVersion } from "@absolute/hooks";
 function Header() {
   
-  const [display,setDisplay] = useState(false);
+  const navRef = useRef(null);
   const [desplegableItem, setDesplegableItem] = useState(false);
   const [isMobile] = UseViewVersion();
-  const mobile = (
+  const hamburger = (
     <div className={`${styles["mobile-content"]}`}>
       <Separator space="md" />
       <Separator space="md" />
       <Separator space="md" />
     </div>
   );
-  const desktop = (
-    <nav className={`${styles["item-header"]} kanut-subtitle-light`}>
+  const applyDisplay = (open=false)=> {
+    if(!navRef || !navRef.current) return console.error("invalid");
+    open ? 
+      navRef.current.classList.add(styles["active"]):
+      navRef.current.classList.remove(styles["active"]);
+    console.log(navRef.current)
+  }
+  const headerNav = (
+    <nav className={`${styles["item-header"]} kanut-subtitle-light`} ref={navRef}>
       <ButtonCircle
         size="medium"
         classname={`mb-hidden ${styles["close-menu-bar"]}`}
+        type="black"
         onClick={(e) => {
          e.stopPropagation();
-          setDisplay(!display);
+         applyDisplay(false);
         }}
       >
         X
@@ -52,7 +60,7 @@ function Header() {
           Servicios
           <ArrowDropIcon className="mb-hidden" active = {desplegableItem}/>
         </p>
-        <div className={styles["disabled"]} />
+        <div className={styles["line-link"]} />
         {desplegableItem && <DrowItem />}
       </div>
 
@@ -70,13 +78,12 @@ function Header() {
         href="https://walink.co/x856dy"
         className={`${styles["item-list"]} ${styles["btn-whatsap"]}`}
       >
-        <i className="fa fa-whatsapp"></i>
+        <WhatsAppIcon/>
         <p className="i-l-wsp kanut-subtitle">WhatsApp</p>
       </a>
     </nav>
   );
-
-
+  
   return (
     <header>
       <div className={styles["item-header"]}>
@@ -86,9 +93,10 @@ function Header() {
       </div>
       <div
         className={styles["hamburger"]}
-        onClick={() =>setDisplay(!display)}
+        onClick={() => isMobile &&  applyDisplay(true)}
       >
-        {display ? mobile : desktop}
+      {headerNav}
+      {isMobile && hamburger} 
       </div>
     </header>
   );
