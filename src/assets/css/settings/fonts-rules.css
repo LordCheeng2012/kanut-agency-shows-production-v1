@@ -1,41 +1,60 @@
-
-:root{
- --fs-sm: clamp(0.8rem, 0.17vi + 0.76rem, 0.89rem);
---fs-base: clamp(1rem, 0.34vi + 0.91rem, 1.19rem);
---fs-md: clamp(1.25rem, 0.61vi + 1.1rem, 1.58rem);
---fs-lg: clamp(1.56rem, 1vi + 1.31rem, 2.11rem);
---fs-xl: clamp(1.95rem, 1.56vi + 1.56rem, 2.81rem);
---fs-xxl: clamp(2.44rem, 2.38vi + 1.85rem, 3.75rem);
---fs-xxxl: clamp(3.05rem, 3.54vi + 2.17rem, 5rem);
+:root {
+  --fs-base: clamp(1rem, 1.5vw , 3rem);
+  --fs-sm: clamp(1rem, 1vi, 3vi);
+  --fs-md: clamp(1.25rem, 1vi + 0.8rem, 4vi);
+  --fs-lg: clamp(1.56rem, 2vi + 0.5rem, 1rem);
+  --fs-xl: clamp(1.95rem, 3vi + 1.56rem, 2rem);
+  --fs-xxl: clamp(2.44rem, 5vi + 1.85rem, 3rem);
+  --fs-xxxl: clamp(3.05rem, 5vi + 2rem, 5rem);
 }
+
 h1 {
-    font-size: clamp(1.8rem, 2vw + 1rem, 3rem);
-    line-height: 1.25;
+  font-size: var(--fs-lg);
+  line-height: 1;
+  text-align: center;
 }
 
 h2 {
-    font-size: clamp(1.5rem, 1vw + 1rem, 1.3rem);
+  font-size: var(--fs-md);
 }
-
-p,a ,li{
-    font-size: clamp(1rem, 1vw + 0.3rem  ,1.5rem);
-    text-decoration: none;
-    text-align: center;
-    cursor: pointer;
-    line-height: 1.3;
+h3{
+  font-size: var( --fs-base);
 }
-a{
-        color: var(--gray-white);
+p,
+a,
+li {
+  font-size: var(--fs-base);
+  text-decoration: none;
+  text-align: center;
+  cursor: pointer;
+  line-height: 1.3;
+}
+a {
+  color: var(--gray-white);
 }
 
 /* 
 clases personalisadas
 */
 
-.signature{
-    font-family: Josefin Sans;
-    font-style: oblique;
-    font-weight: 700;
-    letter-spacing: -1.4px;
-    color: var(--background-gray--service);
+.title {
+  font-size: var(--fs-xxxl);
+  text-align: center;
+  font-weight: 500;
+  color: var(--primary-b-sky);
+  font-family: var(--font-family-title);
+}
+
+.signature {
+  font-family: Josefin Sans;
+  font-style: oblique;
+  font-weight: 700;
+  letter-spacing: -1.4px;
+  color: var(--background-gray--service);
+  font-size: var(--fs-md);
+}
+
+.description > p{
+  text-align: justify;
+  font-size: var(--fs-base);
 }

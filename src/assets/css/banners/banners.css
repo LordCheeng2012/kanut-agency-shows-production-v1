@@ -36,35 +36,33 @@
 
 .background-boda {
   background-image: url("../../imgs/transitions/image_1.png");
-
 }
 
 .background-party {
   background-image: url("../../imgs/transitions/image_2.png");
-
 }
 
 .background-shows {
   background-image: url("../../imgs/transitions/image_3.png");
 }
-.transparent{
+.transparent {
   background-color: transparent !important;
 }
 
 .center {
   display: flex;
-  flex-direction: column;
+  flex-flow: column nowrap;
   justify-content: center;
   align-items: center;
 }
-@media (min-width:1024px) and (max-width:1440px) {
-   .background-template {
-    background-size:contain;
-  
+@media (min-width: 1024px) and (max-width: 1440px) {
+  .background-template {
+    background-size: contain;
   }
+ 
 }
 
-@media(max-width: 1024px) {
+@media (max-width: 1024px) {
   .background-template {
     background-repeat: no-repeat;
     background-size: contain;
@@ -74,18 +72,17 @@
   }
 
   .background-boda {
-   background-color: var(--kanut-boda-text-orange);
+    background-color: var(--kanut-boda-text-orange);
     background-image: none;
   }
 
   .background-party {
-   background-color: var(--kanut-service-party);
+    background-color: var(--kanut-service-party);
     background-image: none;
   }
 
   .background-shows {
-     background-color: var(--kanut-shows-blue);
+    background-color: var(--kanut-shows-blue);
     background-image: none;
   }
-
 }

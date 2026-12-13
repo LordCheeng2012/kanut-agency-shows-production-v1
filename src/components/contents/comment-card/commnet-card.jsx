@@ -1,6 +1,7 @@
 import styles from "./comment-card.module.css";
 import Paths from "@utils/paths";
 import { Image } from "@components";
+import { UseViewVersion } from "@absolute/hooks";
 const { clients } = Paths();
 
 export default function CommentCard({
@@ -11,6 +12,7 @@ export default function CommentCard({
   descriptions = ["comentario dummy ----------"],
   autor = "Autor dummy",
 }) {
+  const [isMobile,isTablet] = UseViewVersion();
   const path = `${clients}/${img}`;
   return (
     <div id={id} className={`center ${styles["card-comment-content"]}`}>
@@ -23,7 +25,7 @@ export default function CommentCard({
           <Image className={styles["img-autor-comment"]} src={path} />
           <section className={styles["comments"]}>
             {descriptions.map((comments) => (
-              <p className={styles["comment"]}>{comments}</p>
+              <p className={`${styles["comment"]}`}>{comments}</p>
               
             ))}
           </section>
@@ -32,9 +34,7 @@ export default function CommentCard({
           </section>
         </div>
       </div>
-      <div className={styles["footer-comment-card"]}>
-
-      </div>
+      {!isMobile && !isTablet && <div className={styles["footer-comment-card"]} />}
     </div>
   );
 }

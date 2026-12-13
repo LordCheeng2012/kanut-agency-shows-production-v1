@@ -1,22 +1,22 @@
 .card-comment-content {
-  max-width: 45vh;
-  justify-content: flex-start;
-  max-height: 120vh;
+  max-width: 20%;
+  /* background-color: brown; */
 }
 .content-card-comment {
-  border-radius: 20px;
-  font-size: small;
   color: black;
+  border-radius: 20px;
   background-color: var(--gray-white);
+  height: 100%;
 }
 .title-service-comment {
-  border-top-right-radius: 15px;
-  border-bottom-right-radius: 15px;
-  margin-top: 1rem;
   padding: 5px;
+  margin-top: 1rem;
   font-size: medium;
   color: var(--gray-white);
+  border-top-right-radius: 15px;
+  border-bottom-right-radius: 15px;
   max-width: 80%;
+  max-height: 10%;
   h3 {
     padding-left: 10px;
   }
@@ -25,37 +25,41 @@
 .comment-img-content {
   justify-content: flex-start;
   position: relative;
-  height: 100vh;
+  height: 90%;
 }
 .img-autor-comment {
   max-width: 40%;
   background-color: transparent;
   margin: 1rem;
+  display:inline;
 }
 .comments {
-  text-align: justify;
+  /* background-color: blue; */
   font-weight: 500;
   word-spacing: -1px;
   padding: 1rem;
   width: 100%;
-  p {
-    margin: 10px;
+  .comment {
+   margin: 10px;
+   font-size: var(--fs-sm);
+   text-align: justify;
   }
 }
 
 .autor {
+  height: 20%;
+  padding: 1.5rem;
   text-align: start;
-  padding: 1.5rem 2.5rem;
   align-self: flex-start;
   font-size: medium;
   font-style: oblique;
   font-weight: 600;
-  font-style: oblique;
   margin-top: auto;
-  
+  p{
+    font-size: var(--fs-sm);
+  }
 }
 .footer-comment-card {
-  height: 10%;
   width: 10%;
   border-left: 5vh solid transparent;
   border-right: 5vh solid transparent;
@@ -63,18 +67,66 @@
 }
 
 @media screen and (min-width: 2000px) {
-  .card-comment-content {
-    max-width: 50vh;
-  }
-  
   .comments {
     word-spacing: -2px;
     padding: 0;
-    width: 85%;
+    width: 80%;
     padding-block: 1rem;
     p {
       margin: 15px;
-      font-size: 1.7rem;
     }
+  }
+}
+@media screen and (max-width:1300px) {
+  .card-comment-content{
+    max-width: 30%;
+  }
+}
+@media screen and (max-width:1000px) {
+  .card-comment-content{
+    max-width: 40%;
+  }
+}
+
+@media screen and (max-width: 768px)  {
+  .card-comment-content {
+    margin-block: var(--space-content);
+    padding-inline: var(--space-content);
+    max-width: 70%;
+    max-height:fit-content;
+    flex-flow: row nowrap;
+    
+  }
+  .comment-img-content {
+    height: auto;
+    flex-flow: column nowrap;
+    position: relative;
+    picture {
+      margin: 1em;
+    }
+  }
+
+  .img-autor-comment {
+    margin: auto;
+    max-width: 40vw;
+  }
+  .comments {
+    p {
+      margin: 0.2em;
+      text-align: justify;
+    }
+  }
+
+  .autor {
+    text-align: center;
+    padding: 1em;
+    align-self: center;
+  }
+}
+
+
+@media screen and (max-width:500px) {
+  .card-comment-content{
+    max-width: 100%;
   }
 }

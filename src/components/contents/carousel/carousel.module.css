@@ -7,7 +7,7 @@
 .carousel-content ul{
     display: flex;
     flex-direction: row;
-    align-items: center;
+    align-items:baseline;
     justify-content: center;
     transition: margin-left 1s ease;
 }
@@ -18,7 +18,16 @@
    display: flex;
    flex-direction: row;
    justify-content: center;
-   align-items: flex-start;
+   align-items: center;
    gap: 1rem;
 
+}
+
+@media screen and (max-width:768px) {
+    .carousel-content > ul >li{
+        gap: 0;
+        height: auto;
+        flex-flow: column wrap;
+        align-items: center;
+    }
 }

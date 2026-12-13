@@ -4,14 +4,21 @@
   width: 100%;
   height: 100%;
 }
-.contact-section > .info-contact,.complaints-section {
- margin-block: 2rem;
+.contact-complaints-section{
+  display: flex;
+  flex-flow: column wrap;
+  justify-content: center;
+  align-items: center;
+}
+.contact-section > div > .info-contact,
+.complaints-section {
+  margin-block: 2rem;
 }
 .info-contact {
   display: flex;
   flex-flow: column nowrap;
   padding: var(--space-font);
-  min-width: 70%;
+  min-width: auto;
   gap: 1rem;
 }
 
@@ -23,7 +30,7 @@
   text-align: center;
   justify-items: center;
   align-items: center;
-  img {
+  picture {
     width: auto;
     image-rendering: auto;
     object-fit: cover;
@@ -33,9 +40,7 @@
     color: var(--gray-white);
     font-weight: 700;
     text-decoration: none;
-    width: 20%;
   }
-
 }
 
 .list-numbers {
@@ -53,53 +58,23 @@
   height: 50%;
   width: 50%;
 }
-
-
-
-@media (max-width: 1024px)  {
-  .info-contact {
-    align-items: center;
-    text-align: center;
-    flex-direction: column;
+@media screen and (max-width:2440px) {
+.contact-complaints-section{
+  flex-flow: row wrap;
+}
+}
+@media (max-width: 768px) {
+  .info-contact {  
+    min-width: auto;
   }
-
   .item-info {
-    flex-direction: column;
-    align-items: center;
-    justify-content: center;
-    gap: 1rem;
-    text-align: center;
-  }
-
-  .item-info img {
-    width: 40px;
-  }
-
-  .item-info a {
     width: auto;
-  }
-
-  .complaints-section {
-    padding: 0.75rem;
-  }
-
-  .claim-big {
-    width: 100%;
-    max-width: 100%;
-  }
-}
-
-@media (max-width: 600px) {
- .info-contact {
-  flex-flow: row wrap ;
-
-}
- .item-info {
-  flex-flow: row;
-  justify-content: center;
-  text-align: center;
-  img{
-    width: 5vw;
-  }
+    flex-flow: row wrap;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    picture {
+      max-width: 50vw;
+    }
   }
 }

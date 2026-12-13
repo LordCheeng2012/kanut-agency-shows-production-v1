@@ -44,8 +44,8 @@
 
 .service__list__item__event_type {
   padding: var(--space-font);
+  padding-inline: calc(var(--space-font) * 5);
   border-radius: 10vw;
-  width: 50%;
 }
 .service__list__item__description {
   padding: var(--space-font);
@@ -65,7 +65,12 @@
   }
   .service__list__item {
     max-width: 100%;
-    height: auto;
+    min-height: auto;
     margin-block: var(--space-content);
+  }
+  .service__list__item__event_type {
+    padding: var(--space-font);
+    border-radius: 10vw;
+    width: 100%;
   }
 }

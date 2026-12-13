@@ -3,11 +3,12 @@ import { Paths } from "@utils/index";
 import { Image, VideoPlayer } from "@components";
 import { useServices } from "@absolute/hooks";
 export default function HistorySection() {
+
   const { getServiceByName } = useServices();
   const kanutBoda = getServiceByName("kanut-boda");
-  console.log(kanutBoda);
   const kanutShows = getServiceByName("kanut-party");
   const kanutParty = getServiceByName("kanut-shows");
+  
   const { fonts } = Paths();
   return (
     <div className={`${styles["history-section"]}`}>

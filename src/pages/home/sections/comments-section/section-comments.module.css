@@ -3,15 +3,32 @@
   display: flex;
   flex-flow: column nowrap;
   align-items: center;
-  min-height: 100vh;
   width: 100%;
-  padding-block: 5rem;
+  padding-block: clamp(2rem, 0.5rem, 5rem);
 }
 
 .content-comments > .title-coments {
   width: 80%;
-  margin-block: 2rem;
+  margin-block: clamp(0.5rem, 0.8rem, 2rem);
+  padding-inline: var(--space-container-md);
 }
-.comment-carousel{
-  max-width: 100% !important; 
+.comment-carousel {
+  padding: var(--space-container-md);
+  max-width: 100% !important;
+  li {
+    align-items: stretch !important;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .content-comments > .title-coments {
+    padding-inline: var(--space-font);
+    width: 100%;
+    margin-block: auto;
+  }
+  .comment-carousel {
+    li {
+      align-items: center !important;
+    }
+  }
 }

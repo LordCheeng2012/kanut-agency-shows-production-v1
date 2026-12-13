@@ -18,7 +18,7 @@ function OurServices({className=""}) {
           ))}
         </div>
       </section>
-      <section>
+      <section className={styles["our-options-service"]}>
         <a href="" className={stylesParent["option"]}>
           Explora el Portafolio
         </a>

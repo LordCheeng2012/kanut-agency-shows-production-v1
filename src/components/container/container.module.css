@@ -11,7 +11,7 @@
 }
 
 .container {
-  padding: 1rem;
+  padding: var(--space-container);
   cursor: pointer;
   /* background-color: brown; */
   display: flex;

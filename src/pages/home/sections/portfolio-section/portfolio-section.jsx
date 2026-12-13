@@ -2,23 +2,25 @@ import styles from "./portfolio-section.module.css";
 import { appData as data } from "@absolute/data/data.js";
 import { utils, Paths } from "@utils/index";
 import { Container, Image } from "@components";
+import { UseViewVersion } from "@absolute/hooks";
 
 export default function PortfolioSection() {
   const { banners } = Paths();
   const { redirect } = utils();
+  const [isMobile] = UseViewVersion();
 
   return (
     <section className={`center ${styles["portfolio-content"]}`}>
-      <h1 className={`${styles["title"]} kanut-title`}>Portafolio</h1>
+      <h1 className="title kanut-title">Portafolio</h1>
       <div className={`${styles["portfolio-list"]}`}>
         {data.portfolio.map((cv, index) => (
           <Container
             className={styles["container-image-project-service"]}
-            size="inline-sm"
+            size={isMobile ? "auto":"inline-md"}
             key={index}
             onClick={() => redirect(`Portfolio/${cv.id}`)}
           >
-            <Image src={ cv.image && `${banners}/${cv.image}`} />
+            <Image display="fill" src={ cv.image && `${banners}/${cv.image}`} className={styles["image-portfolio"]} />
             <section className={`center ${styles["portfolio-subtitle-of-service"]}`}>
               <h1>{cv.title}</h1>
               <h2 className="signature" style={{color:`var(${cv.color})`}}>{cv.service}</h2>

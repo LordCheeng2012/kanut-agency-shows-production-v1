@@ -17,3 +17,9 @@
    bottom: 7vw;
 }
 
+@media screen and (max-width:768px) {
+ .item-carousel-content button{
+   width: 90% !important;
+}
+}
+

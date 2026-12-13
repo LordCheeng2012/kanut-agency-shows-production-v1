@@ -2,9 +2,9 @@ import styles from "./container.module.css";
 function Container({
   children,
   className = undefined,
-  size = "sm",
   cssMerge = false,
   ref = null,
+  size = "sm",
   id = "container-id",
   onClick = ()=>null
 }) {

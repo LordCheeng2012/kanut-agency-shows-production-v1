@@ -5,16 +5,31 @@ export default function AboutSection() {
   const { teams } = Paths();
   return (
     <section className={styles["about-section"]}>
+      <h1 className={`title`}>¿Quienes Somos?</h1>
       <section className={styles["about"]}>
         <Container
+          id={styles["team-1"]}
           size="auto"
           cssMerge={false}
-          className={`${styles["container-team"]} ${styles["up"]}`}
+          className={`${styles["container-team"]}`}
         >
           <Image src={`${teams}/elian.webp`} display="cover" />
-
-          <h3>Elian Santa Cruz Solis</h3>
+        <section className={styles["rol-team"]}>
+           <h3>Elian Santa Cruz Solis</h3>
           <p>(Gerente General)</p>
+        </section>
+        </Container>
+        <Container
+          id={styles["team-2"]}
+          cssMerge={false}
+          size="auto"
+          className={styles["container-team"]}
+        >
+          <Image src={`${teams}/daniela.webp`} display="cover" />
+          <section className={styles["rol-team"]}>
+            <h3>Daniela Coronel Cahuaza</h3>
+            <p>(Gerente Administrativa)</p>
+          </section>
         </Container>
         <div className={`description ${styles["description-about"]}`}>
           <p>
@@ -44,16 +59,6 @@ export default function AboutSection() {
           </p>
           <Button size="medium">Saber Mas</Button>
         </div>
-        <Container
-          cssMerge={false}
-          size="auto"
-          className={styles["container-team"]}
-        >
-          <Image src={`${teams}/daniela.webp`}  display="cover" />
-
-          <h3>Daniela Coronel Cahuaza</h3>
-          <p>(Gerente Administrativa)</p>
-        </Container>
       </section>
     </section>
   );

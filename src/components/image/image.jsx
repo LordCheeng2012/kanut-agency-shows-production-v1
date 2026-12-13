@@ -7,9 +7,12 @@ function Image({
   alt = "no se encontro imagen :(",
   display = "contain",
   className = null,
+  picture = {
+    className:null
+  }
 }) {
   return (
-    <picture>
+    <picture {...picture}>
       <source media="(max-width: 600px)" srcset={mobileSrc} />
       <img
         className={`${styles["img-component"]} ${styles[display]} ${className || styles["detault"]}`}

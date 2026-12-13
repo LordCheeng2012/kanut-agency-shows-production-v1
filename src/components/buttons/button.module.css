@@ -18,36 +18,41 @@ button{
   border-radius: 5px;
   border: none;
   cursor: pointer;
-  text-align: center;
-  padding-inline: clamp(0.3rem, 0.5rem, 1rem);
+  padding-inline: clamp(0.3rem, 2rem, 3rem);
   cursor: pointer;
+  p{
+    text-align: center;
+
+  }
 }
 
 .auto {
-  font-size: var(--font-size-sm);
   height: auto;
+  font-size: var(--font-size-sm);
   min-width: var(--size-sm) ;
   font-weight: 100;
 }
 
+
+
 /* sizes */
 .small {
   font-size: var(--font-size-sm);
-  height: var(--size-sm);
+  max-height: var(--size-sm);
   min-width: var(--size-sm) ;
   padding: var(--pd-sm);
   font-weight: 100;
 }
 .medium {
   font-size: var(--font-size-md);
-  height: var(--size-md);
+  max-height: var(--size-md);
   min-width: var(--size-md) ;
   padding: var(--pd-md);
   font-weight: 500;
 }
 .big {
   font-size: var(--font-size-big);
-  max-height: var(--size-big);
+  min-height: var(--size-big);
   min-width: var(--size-big) ;
   padding: var(--pd-big);
   font-weight: 800;
@@ -55,12 +60,14 @@ button{
 
 .extra-big {
   font-size: var(--font-size-extra-big);
-  height: var(--size-big);
+  min-height: var(--size-big);
   min-width: var(--size-big) * 2;
   padding-left: var(--pd-ext-bg);
   padding-right: var(--pd-ext-bg);
   font-weight: 800;
 }
+
+
 
 /* types */
 .primary {
@@ -128,6 +135,10 @@ button{
   background-color: var(--primary-w);
   color: var(--segondary-brown);
 }
+.small-circle{min-height: var(--size-sm);}
+.medium-circle{min-height: var(--size-md);}
+.big-circle{min-height: var(--size-big);}
+.extra-big-circle{min-height: var(--size-extra-big);}
 
 /* formas */
 .circle > *{
@@ -136,6 +147,15 @@ button{
 .circle {
   border-radius: 50%;
   text-align: center;
+  padding: 0;
+}
+@media screen and (max-width:768px) {
+   button:not(.circle){
+    width: 100%;
+    p{
+      text-align: center;
+    }
+  }
 }
 @media (min-width:768px) {
  .circle > *{

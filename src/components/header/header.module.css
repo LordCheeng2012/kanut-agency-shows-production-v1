@@ -28,7 +28,7 @@ header {
 nav.item-header {
   width: 90%;
   display: flex;
-  flex-flow: row wrap;
+  flex-flow: row nowrap;
   justify-content: flex-end;
   transition: left var(--time-transition);
   align-items: center;
@@ -128,7 +128,7 @@ nav.item-header {
     margin: 0;
   }
 
-  nav {
+  nav.item-header {
     justify-content: center;
   }
 }
