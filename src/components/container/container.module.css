@@ -91,9 +91,9 @@
 
 @media screen and (min-width:2000px) {
   :root{
-  --inline-sm:80%;
-  --inline-md:100%;
-  --inline-lm:150%;
+  --inline-sm:30%;
+  --inline-md:50%;
+  --inline-lm:100%;
 
 
   --block-sm : 25vh;
