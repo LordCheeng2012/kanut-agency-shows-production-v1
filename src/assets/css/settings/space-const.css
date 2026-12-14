@@ -3,6 +3,7 @@
   --space-font-sm:0.5rem;
   --space-font-md:1rem;
   --space-font-lg:1.5rem;
+  --space-container-sm:0.8rem;
   --space-container-md:1rem;
   --space-container:2rem;
 }
@@ -16,6 +17,7 @@
 
 @media (min-width: 1025px) {
   :root{
+    --space-container-sm:0.5rem;
    --space-container:1.5rem;
    --space-container-md:0.5rem;
   }

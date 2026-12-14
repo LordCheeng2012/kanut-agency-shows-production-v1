@@ -26,26 +26,27 @@
   gap: 2vw;
   width: 100%;
   display: flex;
-  flex-flow: row wrap;
+  flex-flow: row nowrap;
   text-align: center;
   justify-items: center;
   align-items: center;
-  picture {
+  a,ul{
+    width: 90%;
+  }
+}
+.picture {
     width: auto;
     image-rendering: auto;
     object-fit: cover;
     background-size: cover;
+    img{
+      max-width: 5vw;
+      width: auto;
+    }
   }
-  a {
-    color: var(--gray-white);
-    font-weight: 700;
-    text-decoration: none;
-  }
-}
 
 .list-numbers {
   color: var(--gray-white);
-  font-weight: 700;
 }
 
 .complaints-section {
@@ -58,10 +59,29 @@
   height: 50%;
   width: 50%;
 }
-@media screen and (max-width:2440px) {
-.contact-complaints-section{
-  flex-flow: row wrap;
-}
+
+@media screen and (max-width:500px) {
+  .item-info{
+    flex-flow: row wrap;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    a,ul{
+    text-align: center;
+    width: 100%;
+    li{
+      text-align: center;
+    }
+  }
+  }
+  .picture {
+    image-rendering: auto;
+    object-fit: cover;
+    background-size: cover;
+    img{
+      max-width: 15vw;
+    }
+  }
 }
 @media (max-width: 768px) {
   .info-contact {  
@@ -69,12 +89,14 @@
   }
   .item-info {
     width: auto;
-    flex-flow: row wrap;
-    justify-content: center;
-    align-items: center;
-    text-align: center;
     picture {
       max-width: 50vw;
     }
   }
+}
+
+@media screen and (max-width:2440px) {
+.contact-complaints-section{
+  flex-flow: row wrap;
+}
 }

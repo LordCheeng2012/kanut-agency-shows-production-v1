@@ -9,9 +9,9 @@ import { useEffect } from "react";
 export default function CommentsSection() {
   const { fonts } = Paths();
   const [isMobile, isTablet, isDesktopL] = UseViewVersion();
-
+  const totalItems = isMobile ? 1 : isDesktopL ? 3 : isTablet ? 2 : 4;
   const hydrateItems = () =>
-    prepareItems(isDesktopL ? 3 : isTablet ? 2 : 4).result.map((items) => {
+    prepareItems(totalItems).result.map((items) => {
       console.log(items);
       return (
         <>
@@ -45,8 +45,8 @@ export default function CommentsSection() {
         classname={styles["comment-carousel"]}
         size="auto"
         items={items}
-        automatic={isDesktopL || isMobile ? true: false}
-        // automatic = {false}
+        automatic={false}
+        scroll = {isMobile}
       />
     </section>
   );

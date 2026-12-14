@@ -1,9 +1,7 @@
 :root{
-  --inline-sm:30%;
-  --inline-md:50%;
-  --inline-lg:100%;
-
-
+  --inline-sm:15vw;
+  --inline-md:35vw;
+  --inline-lg:50vw;
   --block-sm : 10vh;
   --block-md : 50vh;
   --block-md-lg : 70vh;
@@ -49,12 +47,12 @@
 
 /* dimensiones width */
 .inline-sm {
-  max-height: var(--block-md);
+  min-height: var(--block-sm);
   width: var(--inline-sm);
 }
 
 .inline-md {
-  max-height: var(--block-lg);
+  min-height: var(--block-md);
   width: var(--inline-md);
 }
 
@@ -91,10 +89,9 @@
 
 @media screen and (min-width:2000px) {
   :root{
-  --inline-sm:30%;
-  --inline-md:50%;
-  --inline-lm:100%;
-
+  --inline-sm:20vw;
+  --inline-md:40vw;
+  --inline-lm:55vw;
 
   --block-sm : 25vh;
   --block-md : 60vh;

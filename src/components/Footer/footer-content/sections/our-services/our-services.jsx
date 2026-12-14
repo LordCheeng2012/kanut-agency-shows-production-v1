@@ -19,13 +19,13 @@ function OurServices({className=""}) {
         </div>
       </section>
       <section className={styles["our-options-service"]}>
-        <a href="" className={stylesParent["option"]}>
+        <a href="" className={`${stylesParent["option"]} center`}>
           Explora el Portafolio
         </a>
-        <a href="" className={stylesParent["option"]}>
+        <a href="" className={`${stylesParent["option"]} center`}>
           Organizamos tu evento
         </a>
-        <a href="" className={stylesParent["option"]}>
+        <a href="" className={`${stylesParent["option"]} center`}>
           Trabaja con nostros
         </a>
       </section>

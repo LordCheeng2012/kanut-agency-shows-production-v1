@@ -22,7 +22,7 @@ export default function CommentCard({
         </div>
         
         <div className={`center ${styles["comment-img-content"]}`}>
-          <Image className={styles["img-autor-comment"]} src={path} />
+          <Image className={`${styles["img-autor-comment"]}`} picture={{className:"center"}} src={path} />
           <section className={styles["comments"]}>
             {descriptions.map((comments) => (
               <p className={`${styles["comment"]}`}>{comments}</p>

@@ -1,8 +1,8 @@
 :root {
-  --fs-base: clamp(1rem, 1.5vw , 3rem);
-  --fs-sm: clamp(1rem, 1vi, 3vi);
-  --fs-md: clamp(1.25rem, 1vi + 0.8rem, 4vi);
-  --fs-lg: clamp(1.56rem, 2vi + 0.5rem, 1rem);
+  --fs-base: clamp(0.8rem, 1em, 1.5rem);
+  --fs-sm: clamp(1rem, 1vi, 2vi);
+  --fs-md: clamp(1.3rem, 1vi, 4vi);
+  --fs-lg: clamp(1.5rem, 2vi + 0.5rem, 1rem);
   --fs-xl: clamp(1.95rem, 3vi + 1.56rem, 2rem);
   --fs-xxl: clamp(2.44rem, 5vi + 1.85rem, 3rem);
   --fs-xxxl: clamp(3.05rem, 5vi + 2rem, 5rem);
@@ -10,26 +10,35 @@
 
 h1 {
   font-size: var(--fs-lg);
-  line-height: 1;
   text-align: center;
+  height: auto;
 }
 
 h2 {
   font-size: var(--fs-md);
 }
-h3{
-  font-size: var( --fs-base);
+h3 {
+  font-size: var( --fs-sm);
 }
-p,
+a{
+    color: var(--gray-white);
+    text-decoration: none;
+}
 a,
+p,
 li {
-  font-size: var(--fs-base);
   text-decoration: none;
-  text-align: center;
+  text-align: justify;
   cursor: pointer;
   line-height: 1.3;
+  word-spacing: -1px;
 }
+p,li{
+  font-size: var(--fs-base);
+}
+
 a {
+  font-size: var( --fs-sm);
   color: var(--gray-white);
 }
 
@@ -38,6 +47,7 @@ clases personalisadas
 */
 
 .title {
+  white-space:break-spaces;
   font-size: var(--fs-xxxl);
   text-align: center;
   font-weight: 500;
@@ -49,12 +59,41 @@ clases personalisadas
   font-family: Josefin Sans;
   font-style: oblique;
   font-weight: 700;
-  letter-spacing: -1.4px;
   color: var(--background-gray--service);
-  font-size: var(--fs-md);
+  font-size: var(--fs-base);
+  max-width: 25vw;
+}
+.oblique{
+  font-style: oblique;
+  font-weight: 500;
+  font-size: var(--fs-base);
+}
+.kanut-title{
+  margin-block: var(--space-font);
+  font-size: var(--fs-xxl);
 }
 
-.description > p{
-  text-align: justify;
+.description{
   font-size: var(--fs-base);
+  *{
+    font-size: var(--fs-base);
+  }
+}
+.text-center{
+  text-align: center;
+  *{
+    text-align: center;
+  }
+}
+.text-justify{
+  text-align: justify;
+   *{
+    text-align: justify;
+  }
+}
+
+@media screen and (max-width:768px) {
+  .signature {
+  max-width: 100%;
+}
 }

@@ -11,6 +11,7 @@ export const Carousel = ({
   size = null,
   startIn = 0,
   id = "carousel-container",
+  scroll = false,
 }) => {
   if (!items || !Array.isArray(items))
     return console.log("error items not is array valid -> ", items);
@@ -29,21 +30,23 @@ export const Carousel = ({
 
   return (
     <Container
+      id={id}
       cssMerge={false}
       className={`${s["carousel-content"]} ${classname}`}
       size={size || "auto"}
       ref={refCarousel}
-      id={id}
     >
-      <Interface isghost={!automatic} refItemsCarousel={itemsCarousel} />
-      <ul
-        data-carousel-active={automatic ? "true" : "false"}
-        style={{ ...defWidth(items.length, startIn) }}
-      >
-        {items.map((item) => (
-          <li>{item}</li>
-        ))}
-      </ul>
+      <Interface isghost={!automatic || scroll} refItemsCarousel={itemsCarousel} />
+      <section className={`${s["overflow-container"]} ${scroll && s["scroll"]}`}>
+        <ul
+          data-carousel-active={automatic ? "true" : "false"}
+          style={{ ...defWidth(items.length, startIn) }}
+        >
+          {items.map((item) => (
+            <li>{item}</li>
+          ))}
+        </ul>
+      </section>
       <Pagination ref={refPagination} startIn={startIn} items={items.length} />
     </Container>
   );

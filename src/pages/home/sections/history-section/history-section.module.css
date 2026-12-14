@@ -2,7 +2,13 @@
   ---size-video-h: 30vh;
   ---size-video-w: 60vh;
 }
-
+.history-title {
+  display: flex;
+  flex-flow: row nowrap;
+  h1 {
+    font-size: var(--fs-xxl);
+  }
+}
 .history-section {
   text-align: center;
   color: black;
@@ -48,6 +54,7 @@
   border-radius: 10vw;
 }
 .service__list__item__description {
+ 
   padding: var(--space-font);
   margin-block: 1.5rem;
 }
@@ -69,6 +76,7 @@
     margin-block: var(--space-content);
   }
   .service__list__item__event_type {
+    text-align: center;
     padding: var(--space-font);
     border-radius: 10vw;
     width: 100%;

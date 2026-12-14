@@ -9,9 +9,7 @@
   text-decoration: none;
   color: var(--gray-white);
 }
-.our-options-service > a{
-  padding-block: var(--space-container-md);
-}
+
 
 .service-list {
   display: flex;
@@ -20,11 +18,13 @@
 }
 
 @media (max-width: 768px) {
-  .service-list {
-  }
+
   .our-options-service {
     gap: 1vh;
     margin: 0;
     width: 100%;
+    a{
+      padding-block: var(--space-font-sm);
+    }
   }
 }

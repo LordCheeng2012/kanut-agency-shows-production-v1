@@ -1,5 +1,7 @@
 @import url("../../assets/css/root-styles.css");
-
+html,body{
+  overflow-inline: hidden;
+}
 * {
   box-sizing: border-box;
   margin: 0;

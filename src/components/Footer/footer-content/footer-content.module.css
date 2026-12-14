@@ -1,6 +1,7 @@
 
 .footer-content{
     display: inline-flex;
+    flex-flow: row nowrap;
     padding: var( --space-container);
 }
 .footer-content-item{

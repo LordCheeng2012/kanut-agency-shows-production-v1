@@ -5,10 +5,12 @@ import {
   SectionComments,
   HistorySection,
 } from "./sections";
+import { UseViewVersion } from "@absolute/hooks";
 import { Carousel, Button, Image } from "@components";
 import Paths from "@utils/paths";
 const { transitions } = Paths();
 export default function HomePage() {
+  const [isMobile] = UseViewVersion();
   const items = [
     <div className={styles["item-carousel-content"]}>
       <Image
@@ -42,7 +44,7 @@ export default function HomePage() {
   ];
   return (
     <div className={`center ${styles["home-page"]}`}>
-      <Carousel items={items} automatic = {false}/>
+      <Carousel items={items} automatic = {isMobile }/>
       <HistorySection />
       <AboutSection />
       <PortfolioSection />

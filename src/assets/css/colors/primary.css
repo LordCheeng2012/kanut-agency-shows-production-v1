@@ -18,3 +18,7 @@ codigo de colores de uso interno segun brand
 --blue:#1F4DBD;
 
 }
+
+.gris{
+    color: var(--primary-griss);
+}

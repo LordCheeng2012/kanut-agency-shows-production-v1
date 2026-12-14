@@ -5,7 +5,7 @@ import Signature from "./signa-content";
 export const Footer = () => {
  
   return (
-    <footer className={styles["footer"]}>
+    <footer >
      <FooterSection/>
      <Separator/> 
      <Signature/> 

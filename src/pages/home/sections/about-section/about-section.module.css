@@ -14,12 +14,16 @@
   display: flex;
   flex-direction: column;
   justify-content: center;
-  h1 {
-    color: var(--gray-white);
-    margin-block: calc(var(--space-container) + 1rem);
-  }
+  align-items: center;
+  gap:var(--space-container)
 }
-
+.about-title {
+  line-height: 1;
+  word-spacing: 1em;
+  color: var(--gray-white);
+  max-width: 40vw;
+  padding-block: 0;
+}
 .about {
   display: flex;
   flex-direction: row;
@@ -39,17 +43,21 @@
   margin-bottom: 20vh;
 }
 .description-about {
-  color: var(--primary-w);
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  max-width: 50%;
-  padding-inline: var(--space-container);
   order: 2;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  justify-content: center;
+  color: var(--primary-w);
+  padding-inline: var(--space-container);
+  max-width: 50%;
+  display: flex;
+  flex-flow: column nowrap;
+  gap: calc(var(--space-font) + 0.5em);
+  
 }
 .container-team {
-  width: 100%;
+  max-width: 25%;
   color: var(--primary-w);
   display: flex;
   flex-flow: column nowrap;
@@ -62,15 +70,16 @@
     margin-block: var(--space-container);
   }
   .rol-team {
-    text-align: center;
     width: 100%;
     padding-inline: var(--space-font);
   }
 }
 #team-1 {
+  align-self: self-start;
   order: 1;
 }
 #team-2 {
+ 
   order: 3;
 }
 @media screen and (max-width: 768px) {
@@ -80,6 +89,13 @@
     flex-direction: column;
     justify-content: start;
     padding: var(--space-container);
+  }
+  .about-title {
+    word-spacing: 0;
+    text-align: center;
+    color: var(--gray-white);
+    margin-block: calc(var(--space-container));
+    max-width: 100%;
   }
   .about {
     margin-top: 0;
@@ -96,7 +112,6 @@
     order: 3;
     width: auto;
   }
-
   .up {
     margin-bottom: auto;
   }
@@ -106,10 +121,6 @@
     max-width: 100%;
     min-height: auto;
     border-radius: 10px;
-    /* background-color: var(--gray-white); */
-    p {
-      text-align: justify;
-    }
     order: 3;
   }
 
@@ -117,12 +128,16 @@
     align-self: center;
   }
   .container-team {
+    max-width: 100%;
     color: var(--primary-w);
     align-items: center;
     justify-content: center;
     padding-inline: 0;
     font-size: medium;
     font-style: oblique;
+  }
+   .rol-team > * {
+    text-align: center;
   }
 }
 

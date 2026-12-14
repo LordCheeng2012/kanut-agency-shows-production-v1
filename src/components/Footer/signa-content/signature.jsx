@@ -4,13 +4,13 @@ function Signature() {
     return (
     <section className={styles["signature-content"]}>
         <div className={styles["info-legal"]}>
-            <a href={legalPdf} download={legalPdf} >
+            <a href={legalPdf} download={legalPdf} className="text-center" >
                 Términos y Condiciones
             </a>
-            <a href={legalPdf} download={legalPdf} >
+            <a href={legalPdf} download={legalPdf} className="text-center">
                 Politica de privacidad
                 </a>
-            <a href={legalPdf} download={legalPdf}>Politica de Satisfacción Garantizada</a>
+            <a href={legalPdf} className="text-center" download={legalPdf}>Politica de Satisfacción Garantizada</a>
         </div>
         <div className={styles["signature"]}>
             <p>© 2025 KANUT ESPECTACULOS. Todos los derechos reservados</p>

@@ -5,7 +5,7 @@ export default function AboutSection() {
   const { teams } = Paths();
   return (
     <section className={styles["about-section"]}>
-      <h1 className={`title`}>¿Quienes Somos?</h1>
+      <h1 className={`${styles["about-title"]} title`}>¿Quienes Somos?</h1>
       <section className={styles["about"]}>
         <Container
           id={styles["team-1"]}
@@ -48,7 +48,7 @@ export default function AboutSection() {
           <p>
             Con el tiempo entendimos que los momentos más valiosos no se
             repiten: la risa de un niño, la emoción compartida, la energía que
-            une a las personas en una celebración. Allí es donde Kanut cobra
+            une a las personas en una celebración. Allí es donde <strong>Kanut</strong> cobra
             sentido, creando experiencias vibrantes que despiertan ilusión y
             construyen recuerdos que permanecen.
           </p>
@@ -57,7 +57,7 @@ export default function AboutSection() {
             intensidad y corazón. No buscamos solo organizar eventos, sino
             convertir emociones en memorias que acompañen toda la vida.
           </p>
-          <Button size="medium">Saber Mas</Button>
+          <Button size="medium">SABER MAS</Button>
         </div>
       </section>
     </section>
