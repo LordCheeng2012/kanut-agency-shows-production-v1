@@ -36,7 +36,7 @@ export const Carousel = ({
       size={size || "auto"}
       ref={refCarousel}
     >
-      <Interface isghost={!automatic || scroll} refItemsCarousel={itemsCarousel} />
+      <Interface isghost={automatic || scroll} refItemsCarousel={itemsCarousel} />
       <section className={`${s["overflow-container"]} ${scroll && s["scroll"]}`}>
         <ul
           data-carousel-active={automatic ? "true" : "false"}
@@ -47,7 +47,7 @@ export const Carousel = ({
           ))}
         </ul>
       </section>
-      <Pagination ref={refPagination} startIn={startIn} items={items.length} />
+      {!scroll && <Pagination ref={refPagination} startIn={startIn} items={items.length} /> }
     </Container>
   );
 };

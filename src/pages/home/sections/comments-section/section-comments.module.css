@@ -15,9 +15,7 @@
 .comment-carousel {
   padding: var(--space-container-md);
   max-width: 100% !important;
-  li {
-    align-items: stretch !important;
-  }
+
 }
 
 @media screen and (max-width: 768px) {

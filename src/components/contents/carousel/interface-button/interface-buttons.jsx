@@ -7,7 +7,7 @@ export const Interface = ({
   isghost = false,
   refItemsCarousel = null,
 }) => {
-  const show = !isghost ? s["cursor--off"] : "";
+  const show = isghost ? s["cursor--off"] : "";
   const buildclass = `${s["interface-content"]} ${show}`;
 
   return (

@@ -22,7 +22,7 @@ export default function PortfolioSection() {
           >
             <Image display="fill" src={ cv.image && `${banners}/${cv.image}`} className={styles["image-portfolio"]} />
             <section className={`center ${styles["portfolio-subtitle-of-service"]}`}>
-              <h3 className="gris">{cv.title}</h3>
+              <h3 className="gris text-center">{cv.title}</h3>
               <h2 className="oblique" style={{color:`var(${cv.color})`}}>{cv.service}</h2>
             </section>
           </Container>

@@ -5,7 +5,7 @@
   --size-big: 10vh;
   --size-extra-big: 15vh;
   --pd-sm: 0.3em;
-  --pd-md: 0.5em;
+  --pd-md: clamp(1rem,1vi,0.5rem);
   --pd-big: 0.8em;
   --pd-ext-bg: 1em;
   --font-size-sm: var(--fs-sm);
