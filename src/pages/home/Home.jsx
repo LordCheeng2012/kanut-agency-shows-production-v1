@@ -44,7 +44,7 @@ export default function HomePage() {
   ];
   return (
     <div className={`center ${styles["home-page"]}`}>
-      <Carousel items={items} automatic = {isMobile }/>
+      <Carousel items={items} automatic = {isMobile } />
       <HistorySection />
       <AboutSection />
       <PortfolioSection />

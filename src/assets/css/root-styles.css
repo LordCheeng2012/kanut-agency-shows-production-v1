@@ -24,6 +24,7 @@ codigo de colores de uso interno segun brand
 @import url("./settings/fonts-rules.css");
 @import url("./settings/space-const.css");
 @import url("./settings/icons-rules.css");
+@import url("./settings/scroll.css");
 .mb-hidden{
     display: none;
 }
