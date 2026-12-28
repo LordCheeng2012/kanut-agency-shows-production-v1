@@ -9,17 +9,19 @@ import "./bootstrap-iso.css";
 import "./bootstrap.js";
 
 export default function RootLayout() {
-    const { pathname } = useLocation();
-    useEffect(() => {
+  const { pathname } = useLocation();
+  useEffect(() => {
     window.scrollTo(0, 0);
   }, [pathname]);
   return (
     <ErrorBoundary onError={logError} FallbackComponent={FallBackError}>
       <main>
         <Header />
-        <ErrorBoundary onError={logError} FallbackComponent={FallBackError}>
+        <div id="content-page" className={`center`}>
+          <ErrorBoundary onError={logError} FallbackComponent={FallBackError}>
             <Outlet />
-        </ErrorBoundary>
+          </ErrorBoundary>
+        </div>
         <Footer />
       </main>
     </ErrorBoundary>

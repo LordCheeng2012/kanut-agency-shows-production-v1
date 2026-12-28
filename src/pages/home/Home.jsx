@@ -43,12 +43,12 @@ export default function HomePage() {
     </div>,
   ];
   return (
-    <div className={`center ${styles["home-page"]}`}>
+    <>
       <Carousel items={items} automatic = {isMobile } />
       <HistorySection />
       <AboutSection />
       <PortfolioSection />
       <SectionComments />
-    </div>
+    </>
   );
 }
