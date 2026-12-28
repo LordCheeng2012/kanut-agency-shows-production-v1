@@ -5,7 +5,7 @@ function Valores(){
    const {icons} =Paths();
   return (
      <section className={styles['content-valores']}>
-      <h1 className={`${styles['title-content']} kanut-title`}>Valores</h1>
+      <h1 className={`${styles['title-content']} title text-white`}>Valores</h1>
       <ul className={styles['list-valores']}>
         <li><div className={styles['item-list-v']}><img src={`${icons}/kanut-especial.png`} alt="icono kanut especial" className="img-valor" /><h3>Creatividad</h3> </div></li>
         <li><div className={styles['item-list-v']}><img src={`${icons}/fire.webp`} alt="fire" className="img-valor" /><h3>Pasión</h3></div></li>

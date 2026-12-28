@@ -1,44 +1,85 @@
-:root{
-    --size-img:35vh;
-    --space-img:2rem;
+:root {
+  --size-img: 35vh;
+  --space-img: 2rem;
 }
-.content-identity-enterprice{
-    display: flex;
-    flex-direction: column;
-    justify-content: end;
-    align-items: center;
-    height: 100vh;
-    flex-wrap: wrap;
+.about-content-etic {
+  /* border: 1px solid blue; */
+  background-image: url("../../../assets/imgs/backgrounds/Etica.png");
+  background-repeat: no-repeat;
+  background-size: cover;
+  padding-block: var(--space-container);
+  width: 100%;
+}
+.content-identity-enterprice {
+  display: flex;
+  flex-direction: column;
+  justify-content: end;
+  align-items: center;
+  height: 100vh;
+  flex-wrap: wrap;
 }
 
 /* CONTENEDOR GENERAL */
-.mision-vision{
-    display: inline-flex;
-    justify-content: space-between;
-    align-items: center;
+.mision-vision {
+  display: inline-flex;
+  justify-content: space-between;
+  align-items: center;
 }
 
-.item{
-    width: 75vh;
-    flex: 1;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    flex-wrap: wrap;
-    gap: var(--space-img);
+.item {
+  max-width: 40vw;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: var(--space-img);
+  h1 {
+    text-align: start !important;
+  }
 }
-
-
-
+.item-title {
+  width: 100%;
+  color: var(--primary-w);
+}
 /* LOGO */
-.logo{
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    img{ 
-        height: var(--size-img);
-    }
-
+.logo {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  img {
+    height: var(--size-img);
+  }
 }
 
-
+@media screen and (max-width: 1024px) {
+  .about-content-etic {
+    background-image: none;
+    background-color: blue;
+  }
+  .content-identity-enterprice {
+    padding: var(--space-container);
+    height: auto;
+  }
+  .mision-vision {
+    display: flex;
+    flex-flow: column wrap;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(25, 102, 102);
+    padding-inline: var(--space-container);
+    width: 100%;
+  }
+  .item {
+    max-width: 100%;
+    flex: 1;
+    width: auto;
+    display: flex;
+    flex-flow: row wrap;
+    justify-content: center;
+    gap: var(--space-img);
+    #ctn-about-item{
+      flex-flow: row nowrap;
+    }
+  }
+}

@@ -6,6 +6,8 @@ function Container({
   ref = null,
   size = "sm",
   id = "container-id",
+  flex = "column",
+  wrap = "wrap",
   onClick = ()=>null
 }) {
   const buildClass = cssMerge
@@ -13,7 +15,7 @@ function Container({
     : className || styles["container"];
 
   return (
-    <div onClick={onClick} ref={ref} id={id} className={`${buildClass} ${styles[size]}`}>
+    <div onClick={onClick} ref={ref} id={id} className={`${styles[wrap]} ${styles[flex]} ${buildClass} ${styles[size]}`}>
       {children}
     </div>
   );

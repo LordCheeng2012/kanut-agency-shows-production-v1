@@ -91,7 +91,15 @@ clases personalisadas
     text-align: justify;
   }
 }
-
+.start{
+  text-align: start;
+}
+.end{
+  text-align: end;
+}
+.text-white{
+  color: var(--primary-w);
+}
 @media screen and (max-width:768px) {
   .signature {
   max-width: 100%;

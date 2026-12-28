@@ -2,8 +2,8 @@
   --inline-sm:15vw;
   --inline-md:35vw;
   --inline-lg:50vw;
-  --block-sm : 10vh;
-  --block-md : 50vh;
+  --block-sm :10vh;
+  --block-md :50vh;
   --block-md-lg : 70vh;
   --block-lg:100vh;
 }
@@ -14,10 +14,20 @@
   /* background-color: brown; */
   display: flex;
   flex: 1 0 1;
-  flex-wrap: wrap;
-  flex-direction: column;
   align-items: center;
   justify-content: center;
+}
+.wrap{
+  flex-wrap: wrap;
+}
+.nowrap{
+  flex-wrap: nowrap;
+}
+.row{
+  flex-direction: row;
+}
+.column{
+  flex-direction: column;
 }
 .auto {
   height: auto;
@@ -53,12 +63,12 @@
 
 .inline-md {
   min-height: var(--block-md);
-  width: var(--inline-md);
+  min-width: var(--inline-md);
 }
 
 .inline-lg {
   height: auto;
-  width: var(--inline-lg);
+  min-width: var(--inline-lg);
 }
 
 /* dimensiones height */
