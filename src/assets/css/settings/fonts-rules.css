@@ -55,6 +55,14 @@ clases personalisadas
   font-family: var(--font-family-title);
 }
 
+
+.default-font{
+  font-family: var(--font-family-subtitle);
+}
+.font-sans{
+  font-family: var(--font-family-body);
+}
+
 .signature {
   font-family: Josefin Sans;
   font-style: oblique;
@@ -75,8 +83,20 @@ clases personalisadas
 
 .description{
   font-size: var(--fs-base);
-  *{
+  :not(h1,h2){
     font-size: var(--fs-base);
+  }
+}
+.description-md{
+  font-size: var(--fs-md);
+  :not(h1,h2){
+  font-size: var(--fs-md);
+  }
+}
+.description-lg{
+  font-size: var(--fs-lg);
+  :not(h1,h2){
+  font-size: var(--fs-lg);
   }
 }
 .text-center{
@@ -103,5 +123,8 @@ clases personalisadas
 @media screen and (max-width:768px) {
   .signature {
   max-width: 100%;
+}
+.start{
+  text-align: center;
 }
 }

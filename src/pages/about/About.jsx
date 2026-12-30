@@ -7,12 +7,8 @@ export default function About() {
   return (
     <>
       <IdentityEnterprice />
-      <div className={styles["frequents-questions-content"]}>
-        <Questions />
-      </div>
-      <section className={styles["content-about-marcas"]}>
-        <OurBrands />
-      </section>
+      <Questions />
+      <OurBrands />
     </>
   );
 }

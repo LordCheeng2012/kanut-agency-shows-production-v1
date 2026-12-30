@@ -1,7 +1,11 @@
+/*Preguntas frecuentes */
+.frequents-questions-content{
+/* border: 1px solid blue; */
+padding-block: var(--space-container);
+}
 .questions-frequests-content{ 
 height: 100%;
 padding: 5%;
-/* background-color: brown; */
 }
 .title-q-f{
     margin-bottom: 5%;

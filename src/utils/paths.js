@@ -7,6 +7,7 @@ function Paths() {
     clients: `/${RootPath}/imgs/clients`,
     fonts: `/${RootPath}/imgs/fonts`,
     services: `/${RootPath}/imgs/services/list-services`,
+    brands:`/${RootPath}/imgs/services/brands`,
     teams: `/${RootPath}/imgs/teams`,
     banners: `/${RootPath}/imgs/banner`,
     galery: `/${RootPath}/imgs/galery`,

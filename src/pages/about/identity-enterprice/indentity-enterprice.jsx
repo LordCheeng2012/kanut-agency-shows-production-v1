@@ -9,8 +9,14 @@ function IdentityEnterprice() {
       <section className={styles["content-identity-enterprice"]}>
         <div className={styles["mision-vision"]}>
           <section className={styles["item"]}>
-            <h1 className={`${styles["item-title"]} title start`}>Misión</h1>
-            <Container id="ctn-about-item" cssMerge = {true} className={`description text-white`} size="inline-md" flex="column">
+            <Container
+              id={styles["ctn-about-item"]}
+              cssMerge={true}
+              className={`description text-white`}
+              size="inline-md"
+              flex="column"
+            >
+              <h1 className={`${styles["item-title"]} title start`}>Misión</h1>
               <p className={styles["kanut-description-altern"]}>
                 Llevamos emociones y diversión a cada celebración a través de
                 experiencias auténticas que transforman momentos en recuerdos
@@ -19,18 +25,21 @@ function IdentityEnterprice() {
                 ocultos para convertirlos en futuros artistas y líderes del
                 espectáculo.
               </p>
-              <div className={styles["logo"]}>
-                <Image src={cupcakge} alt="" />
-              </div>
             </Container>
+            <div className={styles["logo"]}>
+              <Image src={cupcakge} alt="" />
+            </div>
           </section>
 
-          <section className={styles["item"]}>
-            <h1 className={`${styles["item-title"]} title end`}>Visión</h1>
-            <Container id="ctn-about-item" cssMerge = {true}  className={`description text-white`} size="inline-md" flex="column">
-              <div className={styles["logo"]}>
-                <Image src={ball} alt="" />
-              </div>
+          <section className={`${styles["item"]} ${styles["reverse"]}`}>
+            <Container
+              id={styles["ctn-about-item"]}
+              cssMerge={true}
+              className={`description text-white`}
+              size="inline-md"
+              flex="column"
+            >
+              <h1 className={`${styles["item-title"]} title start`}>Visión</h1>
               <p className={styles["kanut-description-altern"]}>
                 Soñamos con ser la agencia de espectáculos líder a nivel
                 nacional, reconocida por transformar celebraciones en
@@ -44,6 +53,9 @@ function IdentityEnterprice() {
                 emprendedor.
               </p>
             </Container>
+             <div className={styles["logo"]}>
+              <Image src={ball} alt="" />
+            </div>
           </section>
         </div>
       </section>

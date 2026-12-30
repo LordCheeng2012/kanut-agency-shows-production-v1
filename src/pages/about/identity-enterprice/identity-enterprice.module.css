@@ -13,10 +13,9 @@
 .content-identity-enterprice {
   display: flex;
   flex-direction: column;
-  justify-content: end;
+  justify-content: center;
   align-items: center;
   height: 100vh;
-  flex-wrap: wrap;
 }
 
 /* CONTENEDOR GENERAL */
@@ -24,20 +23,22 @@
   display: inline-flex;
   justify-content: space-between;
   align-items: center;
+  max-width: 70vw;
+  /* background-color: brown; */
 }
 
 .item {
   max-width: 40vw;
   flex: 1;
   display: flex;
-  flex-direction: column;
   justify-content: center;
-  flex-wrap: wrap;
+  flex-flow: column wrap;
   gap: var(--space-img);
-  h1 {
-    text-align: start !important;
-  }
 }
+.reverse{
+  flex-direction: column-reverse;
+}
+
 .item-title {
   width: 100%;
   color: var(--primary-w);
@@ -68,7 +69,7 @@
     align-items: center;
     background-color: rgb(25, 102, 102);
     padding-inline: var(--space-container);
-    width: 100%;
+    max-width: 100%;
   }
   .item {
     max-width: 100%;
@@ -77,9 +78,9 @@
     display: flex;
     flex-flow: row wrap;
     justify-content: center;
-    gap: var(--space-img);
-    #ctn-about-item{
-      flex-flow: row nowrap;
-    }
+    gap: 0;
+  }
+  #ctn-about-item{
+    min-height: auto;
   }
 }

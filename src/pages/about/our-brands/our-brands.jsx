@@ -1,16 +1,15 @@
-import CardAnimate from "@components/contents/animate-cart-item";
-import styles from "./our-brands.module.css";
-import {Paths} from "@utils/index"
-import { useState } from "react";
-import Galery from "@components/galery";
+import {CardAnimate,Image} from "@components";
 import { useServices } from "@absolute/hooks";
-
+import styles from "./our-brands.module.css";
+import Galery from "@components/galery";
+import { Paths } from "@utils/index";
+import { useState } from "react";
 
 function OurBrands() {
-  const { services: path } =Paths();
-  const {Loadservice,Allservices} = useServices();
+  const { brands: path } = Paths();
+  const { Loadservice, Allservices } = useServices();
 
-  const listServices = Allservices.slice(0,3).map((s) => {
+  const listServices = Allservices.slice(0, 3).map((s) => {
     return { path: `${path}/${s["name"]}.webp`, name: `${s["name"]}` };
   });
 
@@ -35,24 +34,29 @@ function OurBrands() {
   };
 
   return (
-    <section className={styles["content-our-brands"]}>
-      <section className={styles["brands-content"]}>
-        <ul className={`${styles["our-brands-list"]}`}>
-          {imageList.map((b) => (
-            <CardAnimate
-              ref={`./About?serviceType=${b.name}`}
-              onMouseEnter={onChangeImage}
-              onMouseLeave={onChangeImageRestart}
-            >
-              <img src={b.path} alt={b.name} />
-            </CardAnimate>
-          ))}
-        </ul>
-        <div className={`${styles["description___brand"]} description kanut-description-altern-strong`}>
-          {Loadservice["details"][0]["descriptions"].map((description)=><p>{description}</p>)}
-        </div>
-      </section>   
-      <Galery/>
+    <section className={styles["content-about-marcas"]}>
+      <section className={styles["content-our-brands"]}>
+        <h1 className="title text-white font-sans space-lg">Nuestros Proyectos</h1>
+        <section className={styles["brands-content"]}>
+          <ul className={`${styles["our-brands-list"]}`}>
+            {imageList.map((b) => (
+              <CardAnimate
+                ref={`./About?serviceType=${b.name}`}
+                onMouseEnter={onChangeImage}
+                onMouseLeave={onChangeImageRestart}
+              >
+                <Image src={b.path} alt={b.name} />
+              </CardAnimate>
+            ))}
+          </ul>
+          <div className={`${styles["description___brand"]} description-md`}>
+            {Loadservice["details"][0]["descriptions"].map((description) => (
+              <p className="text-white">{description}</p>
+            ))}
+          </div>
+        </section>
+        <Galery />
+      </section>
     </section>
   );
 }

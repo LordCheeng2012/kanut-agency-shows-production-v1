@@ -17,6 +17,7 @@
     flex-wrap: wrap;
 }
 .item-list-v{
+    text-align: center;
     display: flex;
     flex-direction: column;
     gap: var(--space-items);

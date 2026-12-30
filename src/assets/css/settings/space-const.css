@@ -8,10 +8,25 @@
   --space-container:2rem;
 }
 
+
+.space{
+  margin: var(--space-font);
+}
+.space-sm{
+   margin: var(--space-font-sm);
+}
+.space-md{
+   margin: var(--space-font-md);
+}
+.space-lg{
+   margin: var(--space-font-lg);
+}
+
+
 @media (max-width: 768px)  {
   :root{
-    --space-container:0.5rem;
-    --space-container-md:0.8rem;
+    --space-container:1rem;
+    --space-container-md:0.3rem;
   }
 }
 

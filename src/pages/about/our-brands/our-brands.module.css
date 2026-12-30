@@ -1,42 +1,50 @@
-:root{
-    --space-content:1rem;
-}
-.content-our-brands{
-    height: auto;
-    display: flex;
-    flex-wrap: wrap;
-    flex-direction: column;
-    justify-content:end;
-    align-items: center;
-    padding-top: 15rem;
+.content-about-marcas {
+  /* border: 1px solid blue; */
+  background-image: url("../../assets/imgs/backgrounds/about_marcas.png");
+  background-repeat: no-repeat;
+  background-size: contain;
+  background-color: var(--primary-b-black);
+  padding-block: var(--space-container);
 }
 
-.brands-content{
-    display: inline-block;
-    padding: var(--space-content);
-    /* background-color: rgb(129, 129, 130); */
+.content-our-brands {
+  height: auto;
+  display: flex;
+  flex-wrap: wrap;
+  flex-direction: column;
+  justify-content: end;
+  align-items: center;
+  h1{
+    max-width: 40vw;
+  }
 }
 
-.our-brands-list{
-   width: 100%;
-   display: inline-flex;
-   align-items: center;
-   justify-content: space-evenly;
-   flex-wrap: wrap;
-   overflow: auto;
-   gap: 5rem;
-   /* background-color: aqua; */
-   padding: var(--space-content);
-   img{
-    width: 100%;
-   }
-}
-.description___brand{
-    /* background-color: chocolate; */
-    padding: var(--space-content);
-    font-size: 1.5rem !important;
-    padding-inline: 5rem;
-    line-height: 1.5rem !important;
-    font-weight: 400;
+.brands-content {
+  display: inline-block;
+  padding: var(--space-container);
+  display: flex;
+  flex-flow: column wrap;
+  gap: var(--space-container);
 }
 
+.our-brands-list {
+  display: inline-flex;
+  align-items: center;
+  justify-content: space-evenly;
+  flex-wrap: wrap;
+  overflow: auto;
+  gap: var(--space-container);
+  padding-inline: var(--space-container);
+}
+.description___brand {
+  text-align: justify;
+}
+
+@media screen and (max-width:1024px) {
+  .content-our-brands {
+  h1{
+    max-width: 100%;
+  }
+}
+
+}
